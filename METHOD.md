@@ -69,7 +69,7 @@ An English summary is in [README.md](README.md).
 - 全体の「直った」の割合の差は、ほとんどが definition-list（g03）と aria-required-children（g14）から来ている。グループごとの表で読んでほしい。
 - gpt-oss-120b の出力のうち 3 件は、HTML の引用符が `\"` のまま残っていた（JSON の中でエスケープを二重にした）。g11 r1 は regressed、g04 r4・g13 r2 は fixed と判定されている。ブラウザは `alt=\"\"` を「\"\"」という値として読むので、値が壊れたまま指摘だけが消えた。固めた判定の数字はそのままにしている。
 - g07（label-content-name-mismatch）の指摘は、axe-core 4.14.0 の誤検知だった。NFKD 正規化で濁点・半濁点が結合文字に分かれ、それが空白に置き換えられるため、見える文字を含む名前が一致しないと判定される（`node src/axe-ja-repro.ts`）。
-  同じ種類の不具合（トルコ語の İ）は dequelabs/axe-core#5512 で報告され、PR #5570 で NFKD をやめる修正が入った（2026-11-23。公開版の 4.14.1 には未収録）。g07 の判定の数字もそのままにしている。
+  同じ種類の不具合（トルコ語の İ）は dequelabs/axe-core#5512 で報告され、PR #5570 の修正が入った（2026-11-23。公開版の 4.14.1 には未収録）。この修正は NFKD の前に NFC と case folding を足したもので、NFKD は残っている。g07 の例は 4.14.1 と 4.14.1-canary.32d9bd5（#5570 を含む）でも指摘になった（2026-12-01、Chrome 158）。g07 の判定の数字もそのままにしている。
 - 当て直しは CSS の無い白紙のページで行うので、公開中のページと指摘が変わることがある。g14（aria-required-children）では、公開中のページで挙がりモデルに渡した説明は「not allowed: button」だけだったが、当て直しでは修正前に button・input・img（ロゴ）が挙がる。
   not-fixed の 7 回（Haiku 4 回・Sonnet 2 回・gpt-oss 1 回）は、どれも共有ボタンを listitem の中に入れて button を直しているが、ロゴを含む 3 つ目の子の div に role を付けておらず、ロゴの img だけが残っている。判定の数字はそのままにしている。
 - 公開中のページから取り直すと、指摘が変わることがある（同じ日に 2 回取って、cielos.phantomoon.com の指摘の数が変わった）。
