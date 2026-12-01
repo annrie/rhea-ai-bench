@@ -1,10 +1,12 @@
 # rhea-ai-bench
 
 アクセシビリティの指摘に対する AI の修正案を、さくらの AI Engine の 3 モデルと Claude の 2 モデルに作らせ、axe-core で検査し直して比べた検証のコードとデータです。
-Zenn Fes 2026 秋「さくらの AI チャレンジ祭り」に出す記事のために作りました（記事の URL は公開後に追記します）。
+Zenn Fes 2026 秋「さくらの AI チャレンジ祭り」に出した記事のために作りました。
+記事: [AI の修正案は本当に「直った」のか　さくらの AI Engine の 3 モデルを axe-core で検査し直す](https://zenn.dev/annrie/articles/e2214f17d379d7)
 
 This repository contains the code and data for a benchmark that asks three models on Sakura Internet's AI Engine and two Claude models to propose fixes for accessibility issues, then re-checks every fix with axe-core.
-It was built for an article submitted to Zenn Fes Autumn 2026 (the article URL will be added after publication).
+It was built for an article submitted to Zenn Fes Autumn 2026.
+Article (in Japanese): https://zenn.dev/annrie/articles/e2214f17d379d7
 
 ## 何を比べたか / What was compared
 
