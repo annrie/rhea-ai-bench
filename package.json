@@ -1,0 +1,21 @@
+{
+  "name": "rhea-ai-bench",
+  "private": true,
+  "type": "module",
+  "description": "Rhea の a11y 修正案を、さくらの AI Engine と Claude で比べる検証",
+  "engines": { "node": ">=22.18" },
+  "packageManager": "pnpm@11.28.5",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.8.0",
+    "axe-core": "4.14.0",
+    "puppeteer-core": "25.18.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "typescript": "^6.0.3"
+  }
+}

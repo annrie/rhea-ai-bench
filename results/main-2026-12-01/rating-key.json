@@ -1,0 +1,202 @@
+[
+  {
+    "no": 1,
+    "groupId": "g17",
+    "modelKey": "sonnet-5.5"
+  },
+  {
+    "no": 2,
+    "groupId": "g03",
+    "modelKey": "sonnet-5.5"
+  },
+  {
+    "no": 3,
+    "groupId": "g12",
+    "modelKey": "kimi-k2.7-code"
+  },
+  {
+    "no": 4,
+    "groupId": "g16",
+    "modelKey": "sonnet-5.5"
+  },
+  {
+    "no": 5,
+    "groupId": "g02",
+    "modelKey": "sonnet-5.5"
+  },
+  {
+    "no": 6,
+    "groupId": "g04",
+    "modelKey": "gpt-oss-120b"
+  },
+  {
+    "no": 7,
+    "groupId": "g04",
+    "modelKey": "llm-jp-3.1"
+  },
+  {
+    "no": 8,
+    "groupId": "g14",
+    "modelKey": "haiku-5.5"
+  },
+  {
+    "no": 9,
+    "groupId": "g16",
+    "modelKey": "haiku-5.5"
+  },
+  {
+    "no": 10,
+    "groupId": "g02",
+    "modelKey": "gpt-oss-120b"
+  },
+  {
+    "no": 11,
+    "groupId": "g17",
+    "modelKey": "haiku-5.5"
+  },
+  {
+    "no": 12,
+    "groupId": "g14",
+    "modelKey": "gpt-oss-120b"
+  },
+  {
+    "no": 13,
+    "groupId": "g12",
+    "modelKey": "gpt-oss-120b"
+  },
+  {
+    "no": 14,
+    "groupId": "g04",
+    "modelKey": "kimi-k2.7-code"
+  },
+  {
+    "no": 15,
+    "groupId": "g03",
+    "modelKey": "gpt-oss-120b"
+  },
+  {
+    "no": 16,
+    "groupId": "g07",
+    "modelKey": "llm-jp-3.1"
+  },
+  {
+    "no": 17,
+    "groupId": "g07",
+    "modelKey": "sonnet-5.5"
+  },
+  {
+    "no": 18,
+    "groupId": "g14",
+    "modelKey": "kimi-k2.7-code"
+  },
+  {
+    "no": 19,
+    "groupId": "g17",
+    "modelKey": "llm-jp-3.1"
+  },
+  {
+    "no": 20,
+    "groupId": "g03",
+    "modelKey": "kimi-k2.7-code"
+  },
+  {
+    "no": 21,
+    "groupId": "g04",
+    "modelKey": "haiku-5.5"
+  },
+  {
+    "no": 22,
+    "groupId": "g17",
+    "modelKey": "kimi-k2.7-code"
+  },
+  {
+    "no": 23,
+    "groupId": "g16",
+    "modelKey": "kimi-k2.7-code"
+  },
+  {
+    "no": 24,
+    "groupId": "g12",
+    "modelKey": "llm-jp-3.1"
+  },
+  {
+    "no": 25,
+    "groupId": "g07",
+    "modelKey": "gpt-oss-120b"
+  },
+  {
+    "no": 26,
+    "groupId": "g02",
+    "modelKey": "llm-jp-3.1"
+  },
+  {
+    "no": 27,
+    "groupId": "g02",
+    "modelKey": "kimi-k2.7-code"
+  },
+  {
+    "no": 28,
+    "groupId": "g04",
+    "modelKey": "sonnet-5.5"
+  },
+  {
+    "no": 29,
+    "groupId": "g17",
+    "modelKey": "gpt-oss-120b"
+  },
+  {
+    "no": 30,
+    "groupId": "g03",
+    "modelKey": "haiku-5.5"
+  },
+  {
+    "no": 31,
+    "groupId": "g14",
+    "modelKey": "sonnet-5.5"
+  },
+  {
+    "no": 32,
+    "groupId": "g07",
+    "modelKey": "kimi-k2.7-code"
+  },
+  {
+    "no": 33,
+    "groupId": "g14",
+    "modelKey": "llm-jp-3.1"
+  },
+  {
+    "no": 34,
+    "groupId": "g16",
+    "modelKey": "llm-jp-3.1"
+  },
+  {
+    "no": 35,
+    "groupId": "g02",
+    "modelKey": "haiku-5.5"
+  },
+  {
+    "no": 36,
+    "groupId": "g16",
+    "modelKey": "gpt-oss-120b"
+  },
+  {
+    "no": 37,
+    "groupId": "g03",
+    "modelKey": "llm-jp-3.1"
+  },
+  {
+    "no": 38,
+    "groupId": "g12",
+    "modelKey": "haiku-5.5"
+  },
+  {
+    "no": 39,
+    "groupId": "g12",
+    "modelKey": "sonnet-5.5"
+  },
+  {
+    "no": 40,
+    "groupId": "g07",
+    "modelKey": "haiku-5.5"
+  }
+]

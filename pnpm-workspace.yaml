@@ -1,0 +1,10 @@
+minimumReleaseAge: 10080
+trustPolicy: no-downgrade
+trustPolicyExclude:
+  # chromium-bidi@157.0.8090-0（puppeteer-core 25.18.1 が版を固定して依存する）。Rhea の pnpm-workspace.yaml で
+  #   2026-11-03 に調べて除外したものと同じ版。公開の経路を Chrome for Testing のリリース経路に替えたため
+  #   来歴の証明が無くなったが、公開者（chrome-devtools-npm）もリポジトリも変わっていない。供給網の事故ではない。
+  - chromium-bidi@157.0.8090-0
+  # undici-types@6.21.0（@types/node@22 の依存）。Rhea・digdeeper と同じ除外。6.19.3 以降は来歴の証明が無いが、
+  #   公開者は全版で同じ（undici のメンテナ）、リポジトリも nodejs/undici のまま。
+  - undici-types@6.21.0

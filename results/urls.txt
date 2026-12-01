@@ -1,0 +1,60 @@
+# 検査する URL（作者のサイトだけ）。# で始まる行と空行は読み飛ばす。
+# nuxtation.phantomoon.com（docustation リポジトリ）: 2026-10-20 の修正前データと同じ 9 ページ
+https://nuxtation.phantomoon.com/
+https://nuxtation.phantomoon.com/biblio
+https://nuxtation.phantomoon.com/biblio/chrono1
+https://nuxtation.phantomoon.com/biblio/kamigari
+https://nuxtation.phantomoon.com/blog
+https://nuxtation.phantomoon.com/blog/nuxt-link-card-implementation
+https://nuxtation.phantomoon.com/blog/tags/docus
+https://nuxtation.phantomoon.com/jenre/sf
+https://nuxtation.phantomoon.com/jenre/tags/sf
+# nuxtation.vercel.app（nuxtation リポジトリ）: サイトマップから 8 ページ
+https://nuxtation.vercel.app/
+https://nuxtation.vercel.app/blog
+https://nuxtation.vercel.app/cat
+https://nuxtation.vercel.app/blog/docus-adoption-overview
+https://nuxtation.vercel.app/blog/nuxt-link-card-implementation
+https://nuxtation.vercel.app/blog/nuxt4-with-nuxt-scripts
+https://nuxtation.vercel.app/blog/tags/docus
+https://nuxtation.vercel.app/blog/tags/nuxt
+# cielos.phantomoon.com（Cielos テーマ）: 固定ページ 4 と記事 2
+https://cielos.phantomoon.com/
+https://cielos.phantomoon.com/contact/
+https://cielos.phantomoon.com/unomoon-form/
+https://cielos.phantomoon.com/hero-showcase/
+https://cielos.phantomoon.com/wordpress-theme-unocss/
+https://cielos.phantomoon.com/wordpress-theme-vite/
+# phantomoon.com（読書ブログ、Unomoon テーマ）: ある程度直してある。差が出れば記事に書く
+https://phantomoon.com/
+https://phantomoon.com/archives/html_validator/
+https://phantomoon.com/archives/genre/sf/
+https://phantomoon.com/archives/machaki/kamigari/
+# ladybugsclub.com: a11y の検査をしていない。公開ページだけ（キャストの個別ページは他人の情報なので除く）
+https://ladybugsclub.com/
+https://ladybugsclub.com/about
+https://ladybugsclub.com/contact
+https://ladybugsclub.com/news
+https://ladybugsclub.com/stores
+https://ladybugsclub.com/owner
+# shiori: a11y の検査をしていない。トップだけ（画面はクライアント側で組み立てる）
+# （shiori のトップ 1 ページ。URL は公開していない）
+# irorinote.com: a11y の検査をしていない
+https://irorinote.com/
+https://irorinote.com/courses
+https://irorinote.com/about
+https://irorinote.com/contact
+# vuedation.phantomoon.com: Vue を学び始めたころの勉強用サイト（Vue 3 + Vite、クライアント側で組み立てる）。2 年間手を入れていない。全 13 ページ
+https://vuedation.phantomoon.com/
+https://vuedation.phantomoon.com/about
+https://vuedation.phantomoon.com/author
+https://vuedation.phantomoon.com/production-note
+https://vuedation.phantomoon.com/faq
+https://vuedation.phantomoon.com/form
+https://vuedation.phantomoon.com/news/1
+https://vuedation.phantomoon.com/news/2
+https://vuedation.phantomoon.com/news/3
+https://vuedation.phantomoon.com/news/4
+https://vuedation.phantomoon.com/news/5
+https://vuedation.phantomoon.com/news/6
+https://vuedation.phantomoon.com/news/7

@@ -1,0 +1,11 @@
+node_modules/
+.env
+
+# 収集した生のページ・モデルの生の応答・作業中の出力（公開するのは src/export.ts で書き出した results/ だけ）
+data/
+out/
+
+# 作業メモと記事の下書き（公開しない）
+PLAN.md
+article/
+mask.local.txt

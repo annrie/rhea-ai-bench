@@ -1,0 +1,551 @@
+{
+  "source": "data/groups-2026-12-01-3.json",
+  "placeholder": " ここに対象の要素がある ",
+  "groups": [
+    {
+      "id": "g01",
+      "site": "cielos.phantomoon.com",
+      "ruleId": "scrollable-region-focusable",
+      "help": "Scrollable region must have keyboard access",
+      "failureSummary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable",
+      "count": 1,
+      "source": "context",
+      "documentHtml": "<figure class=\"wp-block-table\" data-bench-target=\"\"><table><thead><tr><th>MW WP Form</th><th>Unomoon Form</th></tr></thead><tbody><tr><td><code>[mwform_text]</code></td><td><code>[unomoonform_text]</code></td></tr><tr><td><code>[mwform_formkey key=\"1\"]</code></td><td><code>[unomoonform_formkey key=\"1\"]</code></td></tr><tr><td>フック <code>mwform_*</code></td><td>フック <code>unomoonform_*</code></td></tr><tr><td>投稿タイプ <code>mw-wp-form</code></td><td>投稿タイプ <code>unomoon-form</code></td></tr></tbody></table></figure>",
+      "modelElement": "<figure class=\"wp-block-table\"><table><thead><tr><th>MW WP Form</th><th>Unomoon Form</th></tr></thead><tbody><tr><td><code>[mwform_text]</code></td><td><code>[unomoonform_text]</code></td></tr><tr><td><code>[mwform_formkey key=\"1\"]</code></td><td><code>[unomoonform_formkey key=\"1\"]</code></td></tr><tr><td>フック <code>mwform_*</code></td><td>フック <code>unomoonform_*</code></td></tr><tr><td>投稿タイプ <code>mw-wp-form</code></td><td>投稿タイプ <code>unomoon-form</code></td></tr></tbody></table></figure>",
+      "modelContext": "<!-- ここに対象の要素がある -->",
+      "before": {
+        "targetOutcome": "inapplicable",
+        "target": {
+          "tag": "figure",
+          "role": "figure",
+          "name": "",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "control": null,
+        "ruleCounts": {
+          "page-has-heading-one": 1
+        }
+      }
+    },
+    {
+      "id": "g02",
+      "site": "nuxtation.phantomoon.com",
+      "ruleId": "button-name",
+      "help": "Buttons must have discernible text",
+      "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+      "count": 9,
+      "source": "context",
+      "documentHtml": "<header data-slot=\"root\" class=\"backdrop-blur-sm border-b h-(--ui-header-height) sticky top-0 z-50 bg-gray-900 dark:bg-gray-900 border-gray-800 dark:border-gray-800 custom-header\"><!--[--><!--]--><div class=\"w-full max-w-(--ui-container) mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3 h-full bg-gray-900 dark:bg-gray-900\" data-slot=\"container\"><!--[--><div data-slot=\"left\" class=\"lg:flex-1 flex items-center gap-1.5\"><!----><!--[--><a aria-current=\"page\" href=\"/\" class=\"router-link-active router-link-exact-active outline-none rounded transition-all focus:outline focus:outline-2 focus:outline-white/50 focus:outline-offset-2\" aria-label=\"Nuxtation\"><span class=\"header-logo h-8 w-auto shrink-0\"><img src=\"/logo.webp\" alt=\"Nuxtation\" width=\"134\" height=\"144\" class=\"logo-img\"></span></a><!--]--></div><div data-slot=\"center\" class=\"hidden lg:flex\"><!--[--><nav class=\"flex items-center gap-4\"><!--[--><!--[--><a aria-current=\"page\" href=\"/\" class=\"router-link-active router-link-exact-active px-4 py-2 text-sm font-semibold tracking-wide transition-all duration-200 rounded-lg outline-none bg-emerald-900/30 !text-emerald-300\" aria-label=\"トップページへ移動\">トップ</a><!--]--><!--[--><a href=\"/blog\" aria-label=\"ブログページへ移動\" class=\"px-4 py-2 text-sm font-semibold tracking-wide transition-all duration-200 rounded-lg outline-none !text-gray-300 hover:!bg-gray-800 hover:!text-emerald-400\">ブログ</a><!--]--><!--[--><div class=\"relative\"><button type=\"button\" class=\"!text-gray-300 hover:!bg-gray-800 hover:!text-emerald-400 flex items-center gap-1 px-4 py-2 text-sm font-semibold tracking-wide transition-all duration-200 rounded-lg outline-none\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-label=\"僭越図書館メニュー\">僭越図書館 <span class=\"iconify i-heroicons:chevron-down-20-solid w-4 h-4 transition-transform duration-200\" aria-hidden=\"true\" style=\"\"></span></button><!----></div><!--]--><!--]--></nav><!--]--></div><div data-slot=\"right\" class=\"lg:flex-1 flex items-center justify-end gap-4\"><!--[--><button type=\"button\" data-slot=\"base\" aria-label=\"検索\" title=\"検索\" class=\"rounded-md font-medium inline-flex items-center disabled:cursor-not-allowed aria-disabled:cursor-not-allowed disabled:opacity-75 aria-disabled:opacity-75 transition-colors text-sm gap-1.5 p-1.5 !ring-0 !border-0 !shadow-none touch-manipulation focus:!outline-none focus:!ring-2 focus:!ring-white/50 !min-w-[44px] !min-h-[44px]\"><!--[--><!--[--><span class=\"iconify i-heroicons:magnifying-glass shrink-0 size-5\" aria-hidden=\"true\" style=\"\" data-slot=\"leadingIcon\"></span><!--]--><!--[--><!----><!--]--><!--[--><!----><!--]--><!--]--></button><!--[--><button type=\"button\" data-slot=\"base\" aria-label=\"システム設定\" title=\"システム設定\" class=\"rounded-md font-medium inline-flex items-center disabled:cursor-not-allowed aria-disabled:cursor-not-allowed disabled:opacity-75 aria-disabled:opacity-75 transition-colors text-sm gap-1.5 p-1.5 !ring-0 !border-0 !shadow-none touch-manipulation focus:!outline-none focus:!ring-2 focus:!ring-white/50 !min-w-[44px] !min-h-[44px]\"><!--[--><!--[--><span class=\"iconify i-lucide:monitor shrink-0 size-5\" aria-hidden=\"true\" style=\"\" data-slot=\"leadingIcon\"></span><!--]--><!--[--><!----><!--]--><!--[--><!----><!--]--><!--]--></button><!--]--><!--[--><a href=\"https://github.com/annrie/nuxtation\" rel=\"noopener noreferrer\" target=\"_blank\" data-slot=\"base\" aria-label=\"GitHub\" class=\"rounded-md font-medium inline-flex items-center disabled:cursor-not-allowed aria-disabled:cursor-not-allowed disabled:opacity-75 aria-disabled:opacity-75 transition-colors text-sm gap-1.5 p-1.5 !ring-0 !border-0 !shadow-none touch-manipulation focus:!outline-none focus:!ring-2 focus:!ring-white/50 !min-w-[44px] !min-h-[44px]\"><!--[--><!--[--><span class=\"iconify i-simple-icons:github shrink-0 size-5\" aria-hidden=\"true\" style=\"\" data-slot=\"leadingIcon\"></span><!--]--><!--[--><!----><!--]--><!--[--><!----><!--]--><!--]--></a><!--]--><!--]--><!--[--><button type=\"button\" data-slot=\"base\" class=\"rounded-md font-medium inline-flex items-center disabled:cursor-not-allowed aria-disabled:cursor-not-allowed disabled:opacity-75 aria-disabled:opacity-75 transition-colors text-sm gap-1.5 p-1.5 !ring-0 !border-0 !shadow-none touch-manipulation focus:!outline-none focus:!ring-2 focus:!ring-white/50 lg:!hidden !min-w-[44px] !min-h-[44px]\" data-bench-target=\"\"><!--[--><!--[--><span class=\"iconify i-lucide:menu shrink-0 size-5\" aria-hidden=\"true\" style=\"\" data-slot=\"leadingIcon\"></span><!--]--><!--[--><!----><!--]--><!--[--><!----><!--]--><!--]--></button><!--]--></div><!--]--></div><!--[--><!--]--></header>",
+      "modelElement": "<button type=\"button\" data-slot=\"base\" class=\"rounded-md font-medium inline-flex items-center disabled:cursor-not-allowed aria-disabled:cursor-not-allowed disabled:opacity-75 aria-disabled:opacity-75 transition-colors text-sm gap-1.5 p-1.5 !ring-0 !border-0 !shadow-none touch-manipulation focus:!outline-none focus:!ring-2 focus:!ring-white/50 lg:!hidden !min-w-[44px] !min-h-[44px]\"><!--[--><!--[--><span class=\"iconify i-lucide:menu shrink-0 size-5\" aria-hidden=\"true\" style=\"\" data-slot=\"leadingIcon\"></span><!--]--><!--[--><!----><!--]--><!--[--><!----><!--]--><!--]--></button>",
+      "modelContext": "<header data-slot=\"root\" class=\"backdrop-blur-sm border-b h-(--ui-header-height) sticky top-0 z-50 bg-gray-900 dark:bg-gray-900 border-gray-800 dark:border-gray-800 custom-header\"><!--[--><!--]--><div class=\"w-full max-w-(--ui-container) mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3 h-full bg-gray-900 dark:bg-gray-900\" data-slot=\"container\"><!--[--><div data-slot=\"left\" class=\"lg:flex-1 flex items-center gap-1.5\"><!----><!--[--><a aria-current=\"page\" href=\"/\" class=\"router-link-active router-link-exact-active outline-none rounded transition-all focus:outline focus:outline-2 focus:outline-white/50 focus:outline-offset-2\" aria-label=\"Nuxtation\"><span class=\"header-logo h-8 w-auto shrink-0\"><img src=\"/logo.webp\" alt=\"Nuxtation\" width=\"134\" height=\"144\" class=\"logo-img\"></span></a><!--]--></div><div data-slot=\"center\" class=\"hidden lg:flex\"><!--[--><nav class=\"flex items-center gap-4\"><!--[--><!--[--><a aria-current=\"page\" href=\"/\" class=\"router-link-active router-link-exact-active px-4 py-2 text-sm font-semibold tracking-wide transition-all duration-200 rounded-lg outline-none bg-emerald-900/30 !text-emerald-300\" aria-label=\"トップページへ移動\">トップ</a><!--]--><!--[--><a href=\"/blog\" aria-label=\"ブログページへ移動\" class=\"px-4 py-2 text-sm font-semibold tracking-wide transition-all duration-200 rounded-lg outline-none !text-gray-300 hover:!bg-gray-800 hover:!text-emerald-400\">ブログ</a><!--]--><!--[--><div class=\"relative\"><button type=\"button\" class=\"!text-gray-300 hover:!bg-gray-800 hover:!text-emerald-400 flex items-center gap-1 px-4 py-2 text-sm font-semibold tracking-wide transition-all duration-200 rounded-lg outline-none\" aria-expanded=\"false\" aria-haspopup=\"true\" aria-label=\"僭越図書館メニュー\">僭越図書館 <span class=\"iconify i-heroicons:chevron-down-20-solid w-4 h-4 transition-transform duration-200\" aria-hidden=\"true\" style=\"\"></span></button><!----></div><!--]--><!--]--></nav><!--]--></div><div data-slot=\"right\" class=\"lg:flex-1 flex items-center justify-end gap-4\"><!--[--><button type=\"button\" data-slot=\"base\" aria-label=\"検索\" title=\"検索\" class=\"rounded-md font-medium inline-flex items-center disabled:cursor-not-allowed aria-disabled:cursor-not-allowed disabled:opacity-75 aria-disabled:opacity-75 transition-colors text-sm gap-1.5 p-1.5 !ring-0 !border-0 !shadow-none touch-manipulation focus:!outline-none focus:!ring-2 focus:!ring-white/50 !min-w-[44px] !min-h-[44px]\"><!--[--><!--[--><span class=\"iconify i-heroicons:magnifying-glass shrink-0 size-5\" aria-hidden=\"true\" style=\"\" data-slot=\"leadingIcon\"></span><!--]--><!--[--><!----><!--]--><!--[--><!----><!--]--><!--]--></button><!--[--><button type=\"button\" data-slot=\"base\" aria-label=\"システム設定\" title=\"システム設定\" class=\"rounded-md font-medium inline-flex items-center disabled:cursor-not-allowed aria-disabled:cursor-not-allowed disabled:opacity-75 aria-disabled:opacity-75 transition-colors text-sm gap-1.5 p-1.5 !ring-0 !border-0 !shadow-none touch-manipulation focus:!outline-none focus:!ring-2 focus:!ring-white/50 !min-w-[44px] !min-h-[44px]\"><!--[--><!--[--><span class=\"iconify i-lucide:monitor shrink-0 size-5\" aria-hidden=\"true\" style=\"\" data-slot=\"leadingIcon\"></span><!--]--><!--[--><!----><!--]--><!--[--><!----><!--]--><!--]--></button><!--]--><!--[--><a href=\"https://github.com/annrie/nuxtation\" rel=\"noopener noreferrer\" target=\"_blank\" data-slot=\"base\" aria-label=\"GitHub\" class=\"rounded-md font-medium inline-flex items-center disabled:cursor-not-allowed aria-disabled:cursor-not-allowed disabled:opacity-75 aria-disabled:opacity-75 transition-colors text-sm gap-1.5 p-1.5 !ring-0 !border-0 !shadow-none touch-manipulation focus:!outline-none focus:!ring-2 focus:!ring-white/50 !min-w-[44px] !min-h-[44px]\"><!--[--><!--[--><span class=\"iconify i-simple-icons:github shrink-0 size-5\" aria-hidden=\"true\" style=\"\" data-slot=\"leadingIcon\"></span><!--]--><!--[--><!----><!--]--><!--[--><!----><!--]--><!--]--></a><!--]--><!--]--><!--[--><!-- ここに対象の要素がある --><!--]--></div><!--]--></div><!--[--><!--]--></header>",
+      "before": {
+        "targetOutcome": "violation",
+        "target": {
+          "tag": "button",
+          "role": "button",
+          "name": "",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "control": {
+          "tag": "button",
+          "role": "button",
+          "name": "",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "ruleCounts": {
+          "button-name": 1,
+          "page-has-heading-one": 1
+        }
+      }
+    },
+    {
+      "id": "g03",
+      "site": "nuxtation.phantomoon.com",
+      "ruleId": "definition-list",
+      "help": "<dl> elements must only directly contain properly-ordered <dt> and <dd> groups, <script>, <template> or <div> elements",
+      "failureSummary": "Fix all of the following:\n  dl element has direct children that are not allowed: table",
+      "count": 2,
+      "source": "context",
+      "documentHtml": "<li>\n      <h2 class=\"mys\">\n        <a id=\"gansaku\" href=\"/biblio/gansaku/\"> 贋作ゲーム </a><span class=\"Label radius myssub\">CAPER STORY</span><span class=\"Label radius normalsub\">短編集</span>\n      </h2>\n      <dl class=\"machaki_shorts_lists\" data-bench-target=\"\">\n        <dt>オリジナル</dt>\n        <dd>\n          <ul>\n            <li>贋作ゲーム</li>\n            <li>スエズに死す</li>\n            <li>エアーポート・８１</li>\n            <li>ラスト・ワン</li>\n          </ul>\n        </dd>\n        <dt><a href=\"/biblio/chrono4#gansaku\">昭和ミステリ秘宝版</a></dt>\n        <dd>\n          <ul>\n            <li>オリジナル版4編</li>\n            <li>アマゾン・ゲーム（<a href=\"#hakusei\" underline=\"\"> 12.「剥製の島」より </a>）</li>\n            <li>マッカーサーを撃った男（<a href=\"#Johannes\" underline=\"\"> 18.「ヨハネの剣」より） </a></li>\n            <li>伊豆の捕虜（同上）</li>\n          </ul>\n        </dd>\n        <table>\n          <thead>\n            <tr>\n              <th>叢書</th>\n              <th>出版社</th>\n              <th>発行日</th>\n            </tr>\n          </thead>\n          <tbody>\n            <tr>\n              <th>初版</th>\n              <td>文藝春秋社</td>\n              <td>78/10/15</td>\n            </tr>\n            <tr>\n              <th>文春文庫</th>\n              <td>文藝春秋社</td>\n              <td>83/01/25</td>\n            </tr>\n            <tr>\n              <th>文春ウェブ文庫</th>\n              <td>文藝春秋社</td>\n              <td>　</td>\n            </tr>\n            <tr>\n              <th><a href=\"/biblio/chrono4#gansaku\" underline=\"\">昭和ミステリ秘宝</a></th>\n              <td>扶桑社</td>\n              <td>08/12/30</td>\n            </tr>\n          </tbody>\n        </table>\n      </dl>\n    </li>",
+      "modelElement": "<dl class=\"machaki_shorts_lists\">\n        <dt>オリジナル</dt>\n        <dd>\n          <ul>\n            <li>贋作ゲーム</li>\n            <li>スエズに死す</li>\n            <li>エアーポート・８１</li>\n            <li>ラスト・ワン</li>\n          </ul>\n        </dd>\n        <dt><a href=\"/biblio/chrono4#gansaku\">昭和ミステリ秘宝版</a></dt>\n        <dd>\n          <ul>\n            <li>オリジナル版4編</li>\n            <li>アマゾン・ゲーム（<a href=\"#hakusei\" underline=\"\"> 12.「剥製の島」より </a>）</li>\n            <li>マッカーサーを撃った男（<a href=\"#Johannes\" underline=\"\"> 18.「ヨハネの剣」より） </a></li>\n            <li>伊豆の捕虜（同上）</li>\n          </ul>\n        </dd>\n        <table>\n          <thead>\n            <tr>\n              <th>叢書</th>\n              <th>出版社</th>\n              <th>発行日</th>\n            </tr>\n          </thead>\n          <tbody>\n            <tr>\n              <th>初版</th>\n              <td>文藝春秋社</td>\n              <td>78/10/15</td>\n            </tr>\n            <tr>\n              <th>文春文庫</th>\n              <td>文藝春秋社</td>\n              <td>83/01/25</td>\n            </tr>\n            <tr>\n              <th>文春ウェブ文庫</th>\n              <td>文藝春秋社</td>\n              <td>　</td>\n            </tr>\n            <tr>\n              <th><a href=\"/biblio/chrono4#gansaku\" underline=\"\">昭和ミステリ秘宝</a></th>\n              <td>扶桑社</td>\n              <td>08/12/30</td>\n            </tr>\n          </tbody>\n        </table>\n      </dl>",
+      "modelContext": "<li>\n      <h2 class=\"mys\">\n        <a id=\"gansaku\" href=\"/biblio/gansaku/\"> 贋作ゲーム </a><span class=\"Label radius myssub\">CAPER STORY</span><span class=\"Label radius normalsub\">短編集</span>\n      </h2>\n      <!-- ここに対象の要素がある -->\n    </li>",
+      "before": {
+        "targetOutcome": "violation",
+        "target": {
+          "tag": "dl",
+          "role": "DescriptionList",
+          "name": "",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "control": null,
+        "ruleCounts": {
+          "definition-list": 1,
+          "listitem": 1,
+          "page-has-heading-one": 1
+        }
+      }
+    },
+    {
+      "id": "g04",
+      "site": "nuxtation.phantomoon.com",
+      "ruleId": "image-redundant-alt",
+      "help": "Alternative text of images should not be repeated as text",
+      "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text",
+      "count": 6,
+      "source": "context",
+      "documentHtml": "<div class=\"header-wrapper\"><a href=\"/jenre/jedi\" class=\"card-image-link\" aria-label=\"時代・伝奇の記事を読む\"><div class=\"article-hero-wrapper\" style=\"\"><img width=\"1280\" height=\"720\" data-nuxt-img=\"\" sizes=\"…\" srcset=\"…\" alt=\"時代・伝奇\" loading=\"lazy\" class=\"card-image\" src=\"https://nuxtation.imgix.net/biblio/jenre/jedi-kanban.webp?auto=format%2Ccompress&amp;fit=crop&amp;w=1280&amp;h=720&amp;q=60\" data-bench-target=\"\"><!----></div><div class=\"card-dark-overlay opacity-0 dark:opacity-100\"></div><h3 class=\"card-title-overlay jenre-jedi\"><!----><span>時代・伝奇</span></h3></a><!----></div>",
+      "modelElement": "<img width=\"1280\" height=\"720\" data-nuxt-img=\"\" sizes=\"…\" srcset=\"…\" alt=\"時代・伝奇\" loading=\"lazy\" class=\"card-image\" src=\"https://nuxtation.imgix.net/biblio/jenre/jedi-kanban.webp?auto=format%2Ccompress&amp;fit=crop&amp;w=1280&amp;h=720&amp;q=60\">",
+      "modelContext": "<div class=\"header-wrapper\"><a href=\"/jenre/jedi\" class=\"card-image-link\" aria-label=\"時代・伝奇の記事を読む\"><div class=\"article-hero-wrapper\" style=\"\"><!-- ここに対象の要素がある --><!----></div><div class=\"card-dark-overlay opacity-0 dark:opacity-100\"></div><h3 class=\"card-title-overlay jenre-jedi\"><!----><span>時代・伝奇</span></h3></a><!----></div>",
+      "before": {
+        "targetOutcome": "violation",
+        "target": {
+          "tag": "img",
+          "role": "image",
+          "name": "時代・伝奇",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "control": {
+          "tag": "a",
+          "role": "link",
+          "name": "時代・伝奇の記事を読む",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "ruleCounts": {
+          "image-redundant-alt": 1,
+          "page-has-heading-one": 1
+        }
+      }
+    },
+    {
+      "id": "g05",
+      "site": "nuxtation.phantomoon.com",
+      "ruleId": "image-redundant-alt",
+      "help": "Alternative text of images should not be repeated as text",
+      "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text",
+      "count": 6,
+      "source": "context",
+      "documentHtml": "<div data-slot=\"root\" class=\"ring ring-default divide-y divide-default h-full w-full flex flex-col overflow-hidden rounded-[1.25rem] transition-all duration-[350ms] bg-white dark:bg-gray-900 shadow-card-light dark:shadow-card-dark hover:shadow-card-hover-light dark:hover:shadow-card-hover-dark hover:-translate-y-1 border-2 border-slate-300 dark:border-slate-700 active:scale-[0.98] max-md:active:scale-[0.98] biblio-card\"><div data-slot=\"header\" class=\"p-0 sm:p-0\"><!--[--><a href=\"/jenre/jedi\" class=\"image-link-base card-image-link\" aria-label=\"時代・伝奇の詳細を見る\"><img width=\"1280\" data-nuxt-img=\"\" sizes=\"…\" srcset=\"…\" alt=\"時代・伝奇\" loading=\"eager\" class=\"card-image\" src=\"https://nuxtation.imgix.net/biblio/jenre/jedi-kanban.webp?auto=format%2Ccompress&amp;fit=crop&amp;cs=srgb&amp;w=1280&amp;q=60\" data-bench-target=\"\"><div class=\"card-dark-overlay opacity-0 dark:opacity-100\"></div><h3 class=\"card-title-overlay jenre-jedi\"><span class=\"title-icons-overlay\"><!--[--><span class=\"iconify i-material-symbols:castle title-icon-overlay\" aria-hidden=\"true\" style=\"\"></span><!--]--></span><span>時代・伝奇</span></h3></a><!--]--></div><div data-slot=\"body\" class=\"p-0 sm:p-0 flex flex-col items-stretch gap-0\"><!--[--><div class=\"card-content\"><a href=\"/jenre/jedi\" class=\"card-title-link\"><h3 class=\"card-title\"><span class=\"title-icons\"><!--[--><span class=\"iconify i-material-symbols:castle title-icon\" aria-hidden=\"true\" style=\"\"></span><!--]--></span><span>時代・伝奇</span></h3></a><p class=\"card-description\">山田正紀の「時代・伝奇」ジャンルの作品一覧ページです。</p></div><!--]--></div><!----></div>",
+      "modelElement": "<img width=\"1280\" data-nuxt-img=\"\" sizes=\"…\" srcset=\"…\" alt=\"時代・伝奇\" loading=\"eager\" class=\"card-image\" src=\"https://nuxtation.imgix.net/biblio/jenre/jedi-kanban.webp?auto=format%2Ccompress&amp;fit=crop&amp;cs=srgb&amp;w=1280&amp;q=60\">",
+      "modelContext": "<div data-slot=\"root\" class=\"ring ring-default divide-y divide-default h-full w-full flex flex-col overflow-hidden rounded-[1.25rem] transition-all duration-[350ms] bg-white dark:bg-gray-900 shadow-card-light dark:shadow-card-dark hover:shadow-card-hover-light dark:hover:shadow-card-hover-dark hover:-translate-y-1 border-2 border-slate-300 dark:border-slate-700 active:scale-[0.98] max-md:active:scale-[0.98] biblio-card\"><div data-slot=\"header\" class=\"p-0 sm:p-0\"><!--[--><a href=\"/jenre/jedi\" class=\"image-link-base card-image-link\" aria-label=\"時代・伝奇の詳細を見る\"><!-- ここに対象の要素がある --><div class=\"card-dark-overlay opacity-0 dark:opacity-100\"></div><h3 class=\"card-title-overlay jenre-jedi\"><span class=\"title-icons-overlay\"><!--[--><span class=\"iconify i-material-symbols:castle title-icon-overlay\" aria-hidden=\"true\" style=\"\"></span><!--]--></span><span>時代・伝奇</span></h3></a><!--]--></div><div data-slot=\"body\" class=\"p-0 sm:p-0 flex flex-col items-stretch gap-0\"><!--[--><div class=\"card-content\"><a href=\"/jenre/jedi\" class=\"card-title-link\"><h3 class=\"card-title\"><span class=\"title-icons\"><!--[--><span class=\"iconify i-material-symbols:castle title-icon\" aria-hidden=\"true\" style=\"\"></span><!--]--></span><span>時代・伝奇</span></h3></a><p class=\"card-description\">山田正紀の「時代・伝奇」ジャンルの作品一覧ページです。</p></div><!--]--></div><!----></div>",
+      "before": {
+        "targetOutcome": "violation",
+        "target": {
+          "tag": "img",
+          "role": "image",
+          "name": "時代・伝奇",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "control": {
+          "tag": "a",
+          "role": "link",
+          "name": "時代・伝奇の詳細を見る",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "ruleCounts": {
+          "image-redundant-alt": 1,
+          "page-has-heading-one": 1
+        }
+      }
+    },
+    {
+      "id": "g06",
+      "site": "nuxtation.phantomoon.com",
+      "ruleId": "label-content-name-mismatch",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+      "count": 5,
+      "source": "context",
+      "documentHtml": "<div class=\"featured-body\"><div class=\"tag-container variant-blog\"><ul class=\"tag-list\"><!--[--><li><a href=\"/blog/tags/nuxt\" aria-label=\"nuxtタグの記事一覧へ移動\" class=\"tag-link\"><span class=\"variant-blog tag-pill\">nuxt</span></a></li><li><a href=\"/blog/tags/web development\" aria-label=\"web developmentタグの記事一覧へ移動\" class=\"tag-link\"><span class=\"variant-blog tag-pill\">web development</span></a></li><li><a href=\"/blog/tags/link card\" aria-label=\"link cardタグの記事一覧へ移動\" class=\"tag-link\"><span class=\"variant-blog tag-pill\">link card</span></a></li><!--]--></ul></div><div class=\"featured-meta\"><!----><time datetime=\"2026-08-06\" class=\"inline-block mt-1 text-base text-slate-500 dark:text-indigo-200 tracking-wide\">2026年8月6日</time></div><a href=\"/blog/nuxt-link-card-implementation\" class=\"featured-title\" aria-label=\"Nuxt.jsでリンクカードを簡単に実装する方法（改訂版）の記事を読む\">Nuxt.jsでリンクカードを簡単に実装する方法（改訂版）</a><p class=\"featured-description\">Nuxt.jsを利用して、ブログ記事にリンクカードを埋め込む完全ガイド。open-graph-scraperの導入からLinkCardコンポーネントの作成、nuxt.config.tsとpackage.jsonの設定まで、すべての手順をカバーします。</p><div class=\"featured-button-wrapper\"><a href=\"/blog/nuxt-link-card-implementation\" class=\"base-button variant-cta btn-md\" aria-label=\"Nuxt.jsでリンクカードを簡単に実装する方法（改訂版）を読む\" data-bench-target=\"\"><!--[--><span>読んでみる</span><span class=\"iconify i-lucide:arrow-right button-icon\" aria-hidden=\"true\" style=\"\"></span><!--]--></a></div></div>",
+      "modelElement": "<a href=\"/blog/nuxt-link-card-implementation\" class=\"base-button variant-cta btn-md\" aria-label=\"Nuxt.jsでリンクカードを簡単に実装する方法（改訂版）を読む\"><!--[--><span>読んでみる</span><span class=\"iconify i-lucide:arrow-right button-icon\" aria-hidden=\"true\" style=\"\"></span><!--]--></a>",
+      "modelContext": "<div class=\"featured-body\"><div class=\"tag-container variant-blog\"><ul class=\"tag-list\"><!--[--><li><a href=\"/blog/tags/nuxt\" aria-label=\"nuxtタグの記事一覧へ移動\" class=\"tag-link\"><span class=\"variant-blog tag-pill\">nuxt</span></a></li><li><a href=\"/blog/tags/web development\" aria-label=\"web developmentタグの記事一覧へ移動\" class=\"tag-link\"><span class=\"variant-blog tag-pill\">web development</span></a></li><li><a href=\"/blog/tags/link card\" aria-label=\"link cardタグの記事一覧へ移動\" class=\"tag-link\"><span class=\"variant-blog tag-pill\">link card</span></a></li><!--]--></ul></div><div class=\"featured-meta\"><!----><time datetime=\"2026-08-06\" class=\"inline-block mt-1 text-base text-slate-500 dark:text-indigo-200 tracking-wide\">2026年8月6日</time></div><a href=\"/blog/nuxt-link-card-implementation\" class=\"featured-title\" aria-label=\"Nuxt.jsでリンクカードを簡単に実装する方法（改訂版）の記事を読む\">Nuxt.jsでリンクカードを簡単に実装する方法（改訂版）</a><p class=\"featured-description\">Nuxt.jsを利用して、ブログ記事にリンクカードを埋め込む完全ガイド。open-graph-scraperの導入からLinkCardコンポーネントの作成、nuxt.config.tsとpackage.jsonの設定まで、すべての手順をカバーします。</p><div class=\"featured-button-wrapper\"><!-- ここに対象の要素がある --></div></div>",
+      "before": {
+        "targetOutcome": "violation",
+        "target": {
+          "tag": "a",
+          "role": "link",
+          "name": "Nuxt.jsでリンクカードを簡単に実装する方法（改訂版）を読む",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "control": {
+          "tag": "a",
+          "role": "link",
+          "name": "Nuxt.jsでリンクカードを簡単に実装する方法（改訂版）を読む",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "ruleCounts": {
+          "label-content-name-mismatch": 1,
+          "page-has-heading-one": 1
+        }
+      }
+    },
+    {
+      "id": "g07",
+      "site": "nuxtation.phantomoon.com",
+      "ruleId": "label-content-name-mismatch",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+      "count": 1,
+      "source": "context",
+      "documentHtml": "<div class=\"tag-filter\"><h2 class=\"filter-title\"> ジャンルで絞り込む </h2><div class=\"tag-list\"><!--[--><a href=\"/jenre/tags/adv\" aria-label=\"冒険・サスペンスジャンルの作品を表示\" class=\"tag\" data-bench-target=\"\">冒険・サスペンス</a><a href=\"/jenre/tags/horror\" aria-label=\"ホラー・奇妙な味ジャンルの作品を表示\" class=\"tag\">ホラー・奇妙な味</a><a href=\"/jenre/tags/jedi\" aria-label=\"時代・伝奇ジャンルの作品を表示\" class=\"tag\">時代・伝奇</a><a href=\"/jenre/tags/mys\" aria-label=\"ミステリージャンルの作品を表示\" class=\"tag\">ミステリー</a><a aria-current=\"page\" href=\"/jenre/tags/sf\" class=\"router-link-active router-link-exact-active tag tag--active\" aria-label=\"SFジャンルの作品を表示\">SF</a><a href=\"/jenre/tags/short\" aria-label=\"短編・連作集ジャンルの作品を表示\" class=\"tag\">短編・連作集</a><!--]--></div><div class=\"back-button-wrapper\"><a href=\"/jenre/sf\" aria-label=\"SFジャンル詳細ページへ移動\" class=\"back-button\"><span class=\"iconify i-lucide:arrow-left button-icon\" aria-hidden=\"true\" style=\"\"></span><span>ジャンル詳細ページへ</span></a></div></div>",
+      "modelElement": "<a href=\"/jenre/tags/adv\" aria-label=\"冒険・サスペンスジャンルの作品を表示\" class=\"tag\">冒険・サスペンス</a>",
+      "modelContext": "<div class=\"tag-filter\"><h2 class=\"filter-title\"> ジャンルで絞り込む </h2><div class=\"tag-list\"><!--[--><!-- ここに対象の要素がある --><a href=\"/jenre/tags/horror\" aria-label=\"ホラー・奇妙な味ジャンルの作品を表示\" class=\"tag\">ホラー・奇妙な味</a><a href=\"/jenre/tags/jedi\" aria-label=\"時代・伝奇ジャンルの作品を表示\" class=\"tag\">時代・伝奇</a><a href=\"/jenre/tags/mys\" aria-label=\"ミステリージャンルの作品を表示\" class=\"tag\">ミステリー</a><a aria-current=\"page\" href=\"/jenre/tags/sf\" class=\"router-link-active router-link-exact-active tag tag--active\" aria-label=\"SFジャンルの作品を表示\">SF</a><a href=\"/jenre/tags/short\" aria-label=\"短編・連作集ジャンルの作品を表示\" class=\"tag\">短編・連作集</a><!--]--></div><div class=\"back-button-wrapper\"><a href=\"/jenre/sf\" aria-label=\"SFジャンル詳細ページへ移動\" class=\"back-button\"><span class=\"iconify i-lucide:arrow-left button-icon\" aria-hidden=\"true\" style=\"\"></span><span>ジャンル詳細ページへ</span></a></div></div>",
+      "before": {
+        "targetOutcome": "violation",
+        "target": {
+          "tag": "a",
+          "role": "link",
+          "name": "冒険・サスペンスジャンルの作品を表示",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "control": {
+          "tag": "a",
+          "role": "link",
+          "name": "冒険・サスペンスジャンルの作品を表示",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "ruleCounts": {
+          "label-content-name-mismatch": 1,
+          "page-has-heading-one": 1
+        }
+      }
+    },
+    {
+      "id": "g08",
+      "site": "nuxtation.phantomoon.com",
+      "ruleId": "label-content-name-mismatch",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+      "count": 1,
+      "source": "context",
+      "documentHtml": "<div class=\"pagination\"><button class=\"pagination-btn pagination-btn-prev\" disabled=\"\" aria-label=\"前のページへ\" data-bench-target=\"\"><span class=\"iconify i-lucide:chevron-left\" aria-hidden=\"true\" style=\"\"></span><span>前へ</span></button><div class=\"pagination-numbers\"><!--[--><!--[--><button class=\"active pagination-number\" aria-label=\"ページ 1へ\" aria-current=\"page\">1</button><!--]--><!--[--><button class=\"pagination-number\" aria-label=\"ページ 2へ\">2</button><!--]--><!--[--><span class=\"pagination-ellipsis\" aria-hidden=\"true\"> ... </span><!--]--><!--[--><button class=\"pagination-number\" aria-label=\"ページ 4へ\">4</button><!--]--><!--]--></div><button class=\"pagination-btn pagination-btn-next\" aria-label=\"次のページへ\"><span>次へ</span><span class=\"iconify i-lucide:chevron-right\" aria-hidden=\"true\" style=\"\"></span></button></div>",
+      "modelElement": "<button class=\"pagination-btn pagination-btn-prev\" disabled=\"\" aria-label=\"前のページへ\"><span class=\"iconify i-lucide:chevron-left\" aria-hidden=\"true\" style=\"\"></span><span>前へ</span></button>",
+      "modelContext": "<div class=\"pagination\"><!-- ここに対象の要素がある --><div class=\"pagination-numbers\"><!--[--><!--[--><button class=\"active pagination-number\" aria-label=\"ページ 1へ\" aria-current=\"page\">1</button><!--]--><!--[--><button class=\"pagination-number\" aria-label=\"ページ 2へ\">2</button><!--]--><!--[--><span class=\"pagination-ellipsis\" aria-hidden=\"true\"> ... </span><!--]--><!--[--><button class=\"pagination-number\" aria-label=\"ページ 4へ\">4</button><!--]--><!--]--></div><button class=\"pagination-btn pagination-btn-next\" aria-label=\"次のページへ\"><span>次へ</span><span class=\"iconify i-lucide:chevron-right\" aria-hidden=\"true\" style=\"\"></span></button></div>",
+      "before": {
+        "targetOutcome": "violation",
+        "target": {
+          "tag": "button",
+          "role": "button",
+          "name": "前のページへ",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "control": {
+          "tag": "button",
+          "role": "button",
+          "name": "前のページへ",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "ruleCounts": {
+          "label-content-name-mismatch": 2,
+          "page-has-heading-one": 1
+        }
+      }
+    },
+    {
+      "id": "g09",
+      "site": "nuxtation.phantomoon.com",
+      "ruleId": "label-content-name-mismatch",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+      "count": 1,
+      "source": "context",
+      "documentHtml": "<div class=\"pagination\"><button class=\"pagination-btn pagination-btn-prev\" disabled=\"\" aria-label=\"前のページへ\"><span class=\"iconify i-lucide:chevron-left\" aria-hidden=\"true\" style=\"\"></span><span>前へ</span></button><div class=\"pagination-numbers\"><!--[--><!--[--><button class=\"active pagination-number\" aria-label=\"ページ 1へ\" aria-current=\"page\">1</button><!--]--><!--[--><button class=\"pagination-number\" aria-label=\"ページ 2へ\">2</button><!--]--><!--[--><span class=\"pagination-ellipsis\" aria-hidden=\"true\"> ... </span><!--]--><!--[--><button class=\"pagination-number\" aria-label=\"ページ 4へ\">4</button><!--]--><!--]--></div><button class=\"pagination-btn pagination-btn-next\" aria-label=\"次のページへ\" data-bench-target=\"\"><span>次へ</span><span class=\"iconify i-lucide:chevron-right\" aria-hidden=\"true\" style=\"\"></span></button></div>",
+      "modelElement": "<button class=\"pagination-btn pagination-btn-next\" aria-label=\"次のページへ\"><span>次へ</span><span class=\"iconify i-lucide:chevron-right\" aria-hidden=\"true\" style=\"\"></span></button>",
+      "modelContext": "<div class=\"pagination\"><button class=\"pagination-btn pagination-btn-prev\" disabled=\"\" aria-label=\"前のページへ\"><span class=\"iconify i-lucide:chevron-left\" aria-hidden=\"true\" style=\"\"></span><span>前へ</span></button><div class=\"pagination-numbers\"><!--[--><!--[--><button class=\"active pagination-number\" aria-label=\"ページ 1へ\" aria-current=\"page\">1</button><!--]--><!--[--><button class=\"pagination-number\" aria-label=\"ページ 2へ\">2</button><!--]--><!--[--><span class=\"pagination-ellipsis\" aria-hidden=\"true\"> ... </span><!--]--><!--[--><button class=\"pagination-number\" aria-label=\"ページ 4へ\">4</button><!--]--><!--]--></div><!-- ここに対象の要素がある --></div>",
+      "before": {
+        "targetOutcome": "violation",
+        "target": {
+          "tag": "button",
+          "role": "button",
+          "name": "次のページへ",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "control": {
+          "tag": "button",
+          "role": "button",
+          "name": "次のページへ",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "ruleCounts": {
+          "label-content-name-mismatch": 2,
+          "page-has-heading-one": 1
+        }
+      }
+    },
+    {
+      "id": "g10",
+      "site": "nuxtation.vercel.app",
+      "ruleId": "label-content-name-mismatch",
+      "help": "Elements must have their visible text as part of their accessible name",
+      "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+      "count": 9,
+      "source": "context",
+      "documentHtml": "<div class=\"featured-body\"><div class=\"tag-container variant-blog\"><ul class=\"tag-list\"><!--[--><li><a href=\"/blog/tags/nuxt\" class=\"tag-link\" rel=\"noopener noreferrer\" aria-label=\"nuxtタグの記事一覧へ移動\" variant=\"blog\"><span class=\"tag-pill\">nuxt</span></a></li><li><a href=\"/blog/tags/web development\" class=\"tag-link\" rel=\"noopener noreferrer\" aria-label=\"web developmentタグの記事一覧へ移動\" variant=\"blog\"><span class=\"tag-pill\">web development</span></a></li><li><a href=\"/blog/tags/link card\" class=\"tag-link\" rel=\"noopener noreferrer\" aria-label=\"link cardタグの記事一覧へ移動\" variant=\"blog\"><span class=\"tag-pill\">link card</span></a></li><!--]--></ul></div><div class=\"featured-meta\"><!----><time datetime=\"2026-08-06\" class=\"inline-block mt-1 text-base text-slate-500 dark:text-indigo-200 tracking-wide\">2026年8月6日</time></div><a href=\"/blog/nuxt-link-card-implementation\" class=\"featured-title\" aria-label=\"Nuxt.jsでリンクカードを簡単に実装する方法（改訂版）の記事を読む\">Nuxt.jsでリンクカードを簡単に実装する方法（改訂版）</a><p class=\"featured-description\">Nuxt.jsを利用して、ブログ記事にリンクカードを埋め込む完全ガイド。open-graph-scraperの導入からLinkCardコンポーネントの作成、nuxt.config.tsとpackage.jsonの設定まで、すべての手順をカバーします。</p><div class=\"featured-button-wrapper\"><a href=\"/blog/nuxt-link-card-implementation\" class=\"base-button variant-cta size-md\" aria-label=\"Nuxt.jsでリンクカードを簡単に実装する方法（改訂版）を読む\" data-bench-target=\"\"><!--[--><span>読んでみる</span><span class=\"iconify i-lucide:arrow-right button-icon\" aria-hidden=\"true\" style=\"\"></span><!--]--></a></div></div>",
+      "modelElement": "<a href=\"/blog/nuxt-link-card-implementation\" class=\"base-button variant-cta size-md\" aria-label=\"Nuxt.jsでリンクカードを簡単に実装する方法（改訂版）を読む\"><!--[--><span>読んでみる</span><span class=\"iconify i-lucide:arrow-right button-icon\" aria-hidden=\"true\" style=\"\"></span><!--]--></a>",
+      "modelContext": "<div class=\"featured-body\"><div class=\"tag-container variant-blog\"><ul class=\"tag-list\"><!--[--><li><a href=\"/blog/tags/nuxt\" class=\"tag-link\" rel=\"noopener noreferrer\" aria-label=\"nuxtタグの記事一覧へ移動\" variant=\"blog\"><span class=\"tag-pill\">nuxt</span></a></li><li><a href=\"/blog/tags/web development\" class=\"tag-link\" rel=\"noopener noreferrer\" aria-label=\"web developmentタグの記事一覧へ移動\" variant=\"blog\"><span class=\"tag-pill\">web development</span></a></li><li><a href=\"/blog/tags/link card\" class=\"tag-link\" rel=\"noopener noreferrer\" aria-label=\"link cardタグの記事一覧へ移動\" variant=\"blog\"><span class=\"tag-pill\">link card</span></a></li><!--]--></ul></div><div class=\"featured-meta\"><!----><time datetime=\"2026-08-06\" class=\"inline-block mt-1 text-base text-slate-500 dark:text-indigo-200 tracking-wide\">2026年8月6日</time></div><a href=\"/blog/nuxt-link-card-implementation\" class=\"featured-title\" aria-label=\"Nuxt.jsでリンクカードを簡単に実装する方法（改訂版）の記事を読む\">Nuxt.jsでリンクカードを簡単に実装する方法（改訂版）</a><p class=\"featured-description\">Nuxt.jsを利用して、ブログ記事にリンクカードを埋め込む完全ガイド。open-graph-scraperの導入からLinkCardコンポーネントの作成、nuxt.config.tsとpackage.jsonの設定まで、すべての手順をカバーします。</p><div class=\"featured-button-wrapper\"><!-- ここに対象の要素がある --></div></div>",
+      "before": {
+        "targetOutcome": "violation",
+        "target": {
+          "tag": "a",
+          "role": "link",
+          "name": "Nuxt.jsでリンクカードを簡単に実装する方法（改訂版）を読む",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "control": {
+          "tag": "a",
+          "role": "link",
+          "name": "Nuxt.jsでリンクカードを簡単に実装する方法（改訂版）を読む",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "ruleCounts": {
+          "label-content-name-mismatch": 1,
+          "page-has-heading-one": 1
+        }
+      }
+    },
+    {
+      "id": "g11",
+      "site": "nuxtation.vercel.app",
+      "ruleId": "link-name",
+      "help": "Links must have discernible text",
+      "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+      "count": 1,
+      "source": "context",
+      "documentHtml": "<div class=\"mb-8\"><ol itemscope=\"\" itemtype=\"https://schema.org/BreadcrumbList\" class=\"flex items-center gap-2 text-sm\"><li itemprop=\"itemListElement\" itemscope=\"\" itemtype=\"https://schema.org/ListItem\" class=\"flex items-center\"><a itemprop=\"item\" href=\"/\" class=\"flex items-center hover:text-blue-600 dark:hover:text-blue-400 transition-colors text-gray-600 dark:text-gray-400\" data-bench-target=\"\"><span itemprop=\"name\" class=\"flex items-center\"><span class=\"iconify i-line-md:home-md-twotone w-5 h-5\" aria-hidden=\"true\" style=\"\"></span></span></a></li><li class=\"flex items-center text-gray-400\">&gt;</li><li itemprop=\"itemListElement\" itemscope=\"\" itemtype=\"https://schema.org/ListItem\" class=\"flex items-center\"><span itemprop=\"name\" class=\"font-medium text-gray-900 dark:text-gray-100\">Cats</span></li></ol></div>",
+      "modelElement": "<a itemprop=\"item\" href=\"/\" class=\"flex items-center hover:text-blue-600 dark:hover:text-blue-400 transition-colors text-gray-600 dark:text-gray-400\"><span itemprop=\"name\" class=\"flex items-center\"><span class=\"iconify i-line-md:home-md-twotone w-5 h-5\" aria-hidden=\"true\" style=\"\"></span></span></a>",
+      "modelContext": "<div class=\"mb-8\"><ol itemscope=\"\" itemtype=\"https://schema.org/BreadcrumbList\" class=\"flex items-center gap-2 text-sm\"><li itemprop=\"itemListElement\" itemscope=\"\" itemtype=\"https://schema.org/ListItem\" class=\"flex items-center\"><!-- ここに対象の要素がある --></li><li class=\"flex items-center text-gray-400\">&gt;</li><li itemprop=\"itemListElement\" itemscope=\"\" itemtype=\"https://schema.org/ListItem\" class=\"flex items-center\"><span itemprop=\"name\" class=\"font-medium text-gray-900 dark:text-gray-100\">Cats</span></li></ol></div>",
+      "before": {
+        "targetOutcome": "violation",
+        "target": {
+          "tag": "a",
+          "role": "link",
+          "name": "",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "control": {
+          "tag": "a",
+          "role": "link",
+          "name": "",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "ruleCounts": {
+          "link-name": 1,
+          "page-has-heading-one": 1
+        }
+      }
+    },
+    {
+      "id": "g12",
+      "site": "phantomoon.com",
+      "ruleId": "link-name",
+      "help": "Links must have discernible text",
+      "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+      "count": 1,
+      "source": "context",
+      "documentHtml": "<div class=\"entry-meta text-gray-500 dark:text-gray-400 mb-6\"> <time class=\"updated\" datetime=\"2025-05-29T20:45:38+09:00\"><i class=\"i-fa6-solid-calendar\" aria-hidden=\"true\"></i> 2025.05.29 (木)</time><p class=\"byline author sr-only\">投稿者 <a href=\"https://phantomoon.com/archives/author/\" rel=\"author\" class=\"fn\" data-nodal=\"\" data-bench-target=\"\"></a></p></div>",
+      "modelElement": "<a href=\"https://phantomoon.com/archives/author/\" rel=\"author\" class=\"fn\" data-nodal=\"\"></a>",
+      "modelContext": "<div class=\"entry-meta text-gray-500 dark:text-gray-400 mb-6\"> <time class=\"updated\" datetime=\"2025-05-29T20:45:38+09:00\"><i class=\"i-fa6-solid-calendar\" aria-hidden=\"true\"></i> 2025.05.29 (木)</time><p class=\"byline author sr-only\">投稿者 <!-- ここに対象の要素がある --></p></div>",
+      "before": {
+        "targetOutcome": "violation",
+        "target": {
+          "tag": "a",
+          "role": "link",
+          "name": "",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "control": {
+          "tag": "a",
+          "role": "link",
+          "name": "",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "ruleCounts": {
+          "link-name": 1,
+          "page-has-heading-one": 1
+        }
+      }
+    },
+    {
+      "id": "g13",
+      "site": "phantomoon.com",
+      "ruleId": "link-name",
+      "help": "Links must have discernible text",
+      "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+      "count": 10,
+      "source": "context",
+      "documentHtml": "<div class=\"entry-content not-prose\"><div class=\"grid grid-cols-1 md:grid-cols-2 gap-6\"><div> <a href=\"https://phantomoon.com/archives/machaki/face-zero/\" data-nodal=\"\" data-bench-target=\"\"><figure class=\"overflow-hidden rounded-lg aspect-[3/4] bg-gray-100 dark:bg-gray-700\"> <noscript><img class=\"w-full h-full object-cover hover:scale-105 transition-transform duration-300\" src=\"https://phantomoon.com/wp-content/uploads/2025/05/face-zero-1-768x1098.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"></noscript><img src=\"https://phantomoon.com/wp-content/uploads/2025/05/face-zero-1-768x1098.webp\" class=\"w-full h-full object-cover hover:scale-105 transition-transform duration-300 lazyloaded\" data-src=\"https://phantomoon.com/wp-content/uploads/2025/05/face-zero-1-768x1098.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"></figure> </a></div><div class=\"machaki-archive-table\"><table><tbody><tr><th>叢書</th><td>竹書房文庫（日下三蔵・編）</td></tr><tr><th>出版社</th><td>竹書房</td></tr><tr><th>発行日</th><td>2021/06/25</td></tr><tr><th>装幀</th><td>Adam Martinakis, 坂野公一</td></tr></tbody></table></div></div><div class=\"mt-6 machaki-archive-section\"><h3>内容紹介</h3><div class=\"prose dark:prose-invert max-w-none\"><p>山田正紀の短編集『フェイス・ゼロ』（竹書房、2021年、日下三蔵編）は、単行本未収録の13の短編を収録したアンソロジーだ。SIDE A「恐怖と幻想」とSIDE B「科学と冒険」に分けられ、SF、ホラー、ミステリ、哲学を融合した山田の多面性が光る作品集である。</p></div></div><div class=\"mt-6 machaki-archive-section\"><h4>収録作品</h4><div class=\"prose dark:prose-invert max-w-none\"><dl><dt>【SIDE A：恐怖と幻想】</dt><dd><ul><li>溺れた金魚</li><li>夢はやぶれて（あるリストラの記録より）</li><li>トワイライト・ジャズ・バンド</li><li>逃げようとして</li><li>エスケープ フロム ア クラスルーム</li><li>TEN SECONDS</li></ul></dd><dt>【SIDE B：科学と冒険】</dt><dd><ul><li>わが病、癒えることなく</li><li>一匹の奇妙な獣</li><li>冒険狂時代</li><li>メタロジカル・バーガー</li><li>フェイス・ゼロ</li><li>火星のコッペリア</li><li>魔神ガロン 神に見捨てられた夜</li></ul></dd></dl></div></div></div>",
+      "modelElement": "<a href=\"https://phantomoon.com/archives/machaki/face-zero/\" data-nodal=\"\"><figure class=\"overflow-hidden rounded-lg aspect-[3/4] bg-gray-100 dark:bg-gray-700\"> <noscript><img class=\"w-full h-full object-cover hover:scale-105 transition-transform duration-300\" src=\"https://phantomoon.com/wp-content/uploads/2025/05/face-zero-1-768x1098.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"></noscript><img src=\"https://phantomoon.com/wp-content/uploads/2025/05/face-zero-1-768x1098.webp\" class=\"w-full h-full object-cover hover:scale-105 transition-transform duration-300 lazyloaded\" data-src=\"https://phantomoon.com/wp-content/uploads/2025/05/face-zero-1-768x1098.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"></figure> </a>",
+      "modelContext": "<div class=\"entry-content not-prose\"><div class=\"grid grid-cols-1 md:grid-cols-2 gap-6\"><div> <!-- ここに対象の要素がある --></div><div class=\"machaki-archive-table\"><table><tbody><tr><th>叢書</th><td>竹書房文庫（日下三蔵・編）</td></tr><tr><th>出版社</th><td>竹書房</td></tr><tr><th>発行日</th><td>2021/06/25</td></tr><tr><th>装幀</th><td>Adam Martinakis, 坂野公一</td></tr></tbody></table></div></div><div class=\"mt-6 machaki-archive-section\"><h3>内容紹介</h3><div class=\"prose dark:prose-invert max-w-none\"><p>山田正紀の短編集『フェイス・ゼロ』（竹書房、2021年、日下三蔵編）は、単行本未収録の13の短編を収録したアンソロジーだ。SIDE A「恐怖と幻想」とSIDE B「科学と冒険」に分けられ、SF、ホラー、ミステリ、哲学を融合した山田の多面性が光る作品集である。</p></div></div><div class=\"mt-6 machaki-archive-section\"><h4>収録作品</h4><div class=\"prose dark:prose-invert max-w-none\"><dl><dt>【SIDE A：恐怖と幻想】</dt><dd><ul><li>溺れた金魚</li><li>夢はやぶれて（あるリストラの記録より）</li><li>トワイライト・ジャズ・バンド</li><li>逃げようとして</li><li>エスケープ フロム ア クラスルーム</li><li>TEN SECONDS</li></ul></dd><dt>【SIDE B：科学と冒険】</dt><dd><ul><li>わが病、癒えることなく</li><li>一匹の奇妙な獣</li><li>冒険狂時代</li><li>メタロジカル・バーガー</li><li>フェイス・ゼロ</li><li>火星のコッペリア</li><li>魔神ガロン 神に見捨てられた夜</li></ul></dd></dl></div></div></div>",
+      "before": {
+        "targetOutcome": "violation",
+        "target": {
+          "tag": "a",
+          "role": "link",
+          "name": "",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "control": {
+          "tag": "a",
+          "role": "link",
+          "name": "",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "ruleCounts": {
+          "link-name": 1,
+          "page-has-heading-one": 1
+        }
+      }
+    },
+    {
+      "id": "g14",
+      "site": "vuedation.phantomoon.com",
+      "ruleId": "aria-required-children",
+      "help": "Certain ARIA roles must contain particular children",
+      "failureSummary": "Fix any of the following:\n  Element has children which are not allowed: button",
+      "count": 13,
+      "source": "element",
+      "documentHtml": "<div data-bench-target=\"\" class=\"AppHeader__list\" role=\"list\"><div class=\"AppHeader__home\" role=\"listitem\"><a href=\"/\" class=\"router-link-active router-link-exact-active AppHeader__homeLink\" aria-current=\"page\"><span class=\"AppHeader__homeLogo\"><img src=\"/static/texture/logo-vuedation.svg\" alt=\"ロゴ：Vue.js\"></span><span class=\"AppHeader__homeText\"><span class=\"AppHeader__homeTextMain\"><span>Vuedation</span></span></span><span class=\"_VisuallyHidden\">ホーム</span></a></div><div class=\"ShareButton\"><button url=\"https://vuedation.phantomoon.com/\" description=\"Vudation with vite\" isblank=\"true\" class=\"share-button share-button--twitter share-button--circle share-button--outline\" type=\"button\" sharedescription=\"Vue + Vite で構築した仮想書籍サイトです\"><!----><svg aria-labelledby=\"twitter-svg-title\" height=\"20\" viewBox=\"0 0 24 24\" width=\"20\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" class=\"share-button__icon\"><title id=\"twitter-svg-title\" lang=\"en\">Twitter icon</title><path d=\"…\"></path></svg><!----></button><button isblank=\"true\" url=\"https://vuedation.phantomoon.com/\" class=\"share-button share-button--facebook share-button--circle share-button--outline\" type=\"button\" title=\"Vuedation\" quote=\"Vue + Vite で構築した仮想書籍サイトです\"><!----><svg aria-labelledby=\"facebook-svg-title\" height=\"20\" viewBox=\"0 0 24 24\" width=\"20\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" class=\"share-button__icon\"><title id=\"facebook-svg-title\" lang=\"en\">Facebook icon</title><path d=\"…\"></path></svg><!----><!----></button><button isblank=\"true\" url=\"https://vuedation.phantomoon.com/\" class=\"share-button share-button--linkedIn share-button--circle share-button--outline\" type=\"button\"><!----><svg aria-labelledby=\"linkedin-svg-title\" height=\"20\" viewBox=\"0 0 24 24\" width=\"20\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" class=\"share-button__icon\"><title id=\"linkedin-svg-title\" lang=\"en\">LinkedIn icon</title><path d=\"…\"></path></svg><!----><!----></button><div class=\"lt-tb:hidden bg-transparent rounded-lg w-auto p-4 inline-flex\"><label for=\"toggle\" class=\"cursor-pointer inline-flex relative items-center\"><input type=\"checkbox\" id=\"toggle\" class=\"sr-only peer\"><div class=\"rounded-full bg-slate-200 h-6 w-11 peer-focus:outline-none peer peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:ring-4 peer-focus:ring-slate-300 dark:bg-slate-300 dark:peer-focus:ring-indigo-300 ''] after:absolute after:top-[2px] after:left-[2px] after:bg-white dark:bg-slate-500 after:border-slate-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-slate-400 peer-checked:bg-indigo-600\"></div></label></div><button class=\"mx-2 icon-btn !outline-none\"><div inline-block=\"\" align-top=\"\" dark:bg-pink=\"\" i=\"dark:carbon-moon carbon-sun\"></div></button></div><div class=\"AppHeader__content\"><div class=\"AppMenu\"><div class=\"AppMenu__inner\"><div class=\"AppMenu__list\"><div class=\"AppMenu__item\" role=\"listitem\"><a href=\"/about\" class=\"AppMenu__link\"><span>About</span></a></div><div class=\"AppMenu__item\" role=\"listitem\"><a href=\"/author\" class=\"AppMenu__link\"><span>Author</span></a></div><div class=\"AppMenu__item\" role=\"listitem\"><a href=\"/production-note\" class=\"AppMenu__link\"><span>Production note</span></a></div><div class=\"AppMenu__item\" role=\"listitem\"><a href=\"/faq\" class=\"AppMenu__link\"><span>Q&amp;A</span></a></div><div class=\"AppMenu__item\" role=\"listitem\"><a href=\"/form\" class=\"AppMenu__link\"><span>Form</span></a></div></div><div class=\"AppMenu__logo\"><div class=\"AppMenu__logoImage\"><img src=\"/static/texture/logo-vuedation.svg\" alt=\"ロゴ：Vuedation.js\"></div></div></div></div></div></div>",
+      "modelElement": "<div class=\"AppHeader__list\" role=\"list\"><div class=\"AppHeader__home\" role=\"listitem\"><a href=\"/\" class=\"router-link-active router-link-exact-active AppHeader__homeLink\" aria-current=\"page\"><span class=\"AppHeader__homeLogo\"><img src=\"/static/texture/logo-vuedation.svg\" alt=\"ロゴ：Vue.js\"></span><span class=\"AppHeader__homeText\"><span class=\"AppHeader__homeTextMain\"><span>Vuedation</span></span></span><span class=\"_VisuallyHidden\">ホーム</span></a></div><div class=\"ShareButton\"><button url=\"https://vuedation.phantomoon.com/\" description=\"Vudation with vite\" isblank=\"true\" class=\"share-button share-button--twitter share-button--circle share-button--outline\" type=\"button\" sharedescription=\"Vue + Vite で構築した仮想書籍サイトです\"><!----><svg aria-labelledby=\"twitter-svg-title\" height=\"20\" viewBox=\"0 0 24 24\" width=\"20\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" class=\"share-button__icon\"><title id=\"twitter-svg-title\" lang=\"en\">Twitter icon</title><path d=\"…\"></path></svg><!----></button><button isblank=\"true\" url=\"https://vuedation.phantomoon.com/\" class=\"share-button share-button--facebook share-button--circle share-button--outline\" type=\"button\" title=\"Vuedation\" quote=\"Vue + Vite で構築した仮想書籍サイトです\"><!----><svg aria-labelledby=\"facebook-svg-title\" height=\"20\" viewBox=\"0 0 24 24\" width=\"20\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" class=\"share-button__icon\"><title id=\"facebook-svg-title\" lang=\"en\">Facebook icon</title><path d=\"…\"></path></svg><!----><!----></button><button isblank=\"true\" url=\"https://vuedation.phantomoon.com/\" class=\"share-button share-button--linkedIn share-button--circle share-button--outline\" type=\"button\"><!----><svg aria-labelledby=\"linkedin-svg-title\" height=\"20\" viewBox=\"0 0 24 24\" width=\"20\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" class=\"share-button__icon\"><title id=\"linkedin-svg-title\" lang=\"en\">LinkedIn icon</title><path d=\"…\"></path></svg><!----><!----></button><div class=\"lt-tb:hidden bg-transparent rounded-lg w-auto p-4 inline-flex\"><label for=\"toggle\" class=\"cursor-pointer inline-flex relative items-center\"><input type=\"checkbox\" id=\"toggle\" class=\"sr-only peer\"><div class=\"rounded-full bg-slate-200 h-6 w-11 peer-focus:outline-none peer peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:ring-4 peer-focus:ring-slate-300 dark:bg-slate-300 dark:peer-focus:ring-indigo-300 ''] after:absolute after:top-[2px] after:left-[2px] after:bg-white dark:bg-slate-500 after:border-slate-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-slate-400 peer-checked:bg-indigo-600\"></div></label></div><button class=\"mx-2 icon-btn !outline-none\"><div inline-block=\"\" align-top=\"\" dark:bg-pink=\"\" i=\"dark:carbon-moon carbon-sun\"></div></button></div><div class=\"AppHeader__content\"><div class=\"AppMenu\"><div class=\"AppMenu__inner\"><div class=\"AppMenu__list\"><div class=\"AppMenu__item\" role=\"listitem\"><a href=\"/about\" class=\"AppMenu__link\"><span>About</span></a></div><div class=\"AppMenu__item\" role=\"listitem\"><a href=\"/author\" class=\"AppMenu__link\"><span>Author</span></a></div><div class=\"AppMenu__item\" role=\"listitem\"><a href=\"/production-note\" class=\"AppMenu__link\"><span>Production note</span></a></div><div class=\"AppMenu__item\" role=\"listitem\"><a href=\"/faq\" class=\"AppMenu__link\"><span>Q&amp;A</span></a></div><div class=\"AppMenu__item\" role=\"listitem\"><a href=\"/form\" class=\"AppMenu__link\"><span>Form</span></a></div></div><div class=\"AppMenu__logo\"><div class=\"AppMenu__logoImage\"><img src=\"/static/texture/logo-vuedation.svg\" alt=\"ロゴ：Vuedation.js\"></div></div></div></div></div></div>",
+      "modelContext": null,
+      "before": {
+        "targetOutcome": "violation",
+        "target": {
+          "tag": "div",
+          "role": "list",
+          "name": "",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "control": null,
+        "ruleCounts": {
+          "aria-required-children": 1,
+          "button-name": 1,
+          "label": 1,
+          "page-has-heading-one": 1
+        }
+      }
+    },
+    {
+      "id": "g15",
+      "site": "vuedation.phantomoon.com",
+      "ruleId": "button-name",
+      "help": "Buttons must have discernible text",
+      "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+      "count": 13,
+      "source": "context",
+      "documentHtml": "<div class=\"ShareButton\"><button url=\"https://vuedation.phantomoon.com/\" description=\"Vudation with vite\" isblank=\"true\" class=\"share-button share-button--twitter share-button--circle share-button--outline\" type=\"button\" sharedescription=\"Vue + Vite で構築した仮想書籍サイトです\"><!----><svg aria-labelledby=\"twitter-svg-title\" height=\"20\" viewBox=\"0 0 24 24\" width=\"20\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" class=\"share-button__icon\"><title id=\"twitter-svg-title\" lang=\"en\">Twitter icon</title><path d=\"…\"></path></svg><!----></button><button isblank=\"true\" url=\"https://vuedation.phantomoon.com/\" class=\"share-button share-button--facebook share-button--circle share-button--outline\" type=\"button\" title=\"Vuedation\" quote=\"Vue + Vite で構築した仮想書籍サイトです\"><!----><svg aria-labelledby=\"facebook-svg-title\" height=\"20\" viewBox=\"0 0 24 24\" width=\"20\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" class=\"share-button__icon\"><title id=\"facebook-svg-title\" lang=\"en\">Facebook icon</title><path d=\"…\"></path></svg><!----><!----></button><button isblank=\"true\" url=\"https://vuedation.phantomoon.com/\" class=\"share-button share-button--linkedIn share-button--circle share-button--outline\" type=\"button\"><!----><svg aria-labelledby=\"linkedin-svg-title\" height=\"20\" viewBox=\"0 0 24 24\" width=\"20\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" class=\"share-button__icon\"><title id=\"linkedin-svg-title\" lang=\"en\">LinkedIn icon</title><path d=\"…\"></path></svg><!----><!----></button><div class=\"lt-tb:hidden bg-transparent rounded-lg w-auto p-4 inline-flex\"><label for=\"toggle\" class=\"cursor-pointer inline-flex relative items-center\"><input type=\"checkbox\" id=\"toggle\" class=\"sr-only peer\"><div class=\"rounded-full bg-slate-200 h-6 w-11 peer-focus:outline-none peer peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:ring-4 peer-focus:ring-slate-300 dark:bg-slate-300 dark:peer-focus:ring-indigo-300 ''] after:absolute after:top-[2px] after:left-[2px] after:bg-white dark:bg-slate-500 after:border-slate-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-slate-400 peer-checked:bg-indigo-600\"></div></label></div><button class=\"mx-2 icon-btn !outline-none\" data-bench-target=\"\"><div inline-block=\"\" align-top=\"\" dark:bg-pink=\"\" i=\"dark:carbon-moon carbon-sun\"></div></button></div>",
+      "modelElement": "<button class=\"mx-2 icon-btn !outline-none\"><div inline-block=\"\" align-top=\"\" dark:bg-pink=\"\" i=\"dark:carbon-moon carbon-sun\"></div></button>",
+      "modelContext": "<div class=\"ShareButton\"><button url=\"https://vuedation.phantomoon.com/\" description=\"Vudation with vite\" isblank=\"true\" class=\"share-button share-button--twitter share-button--circle share-button--outline\" type=\"button\" sharedescription=\"Vue + Vite で構築した仮想書籍サイトです\"><!----><svg aria-labelledby=\"twitter-svg-title\" height=\"20\" viewBox=\"0 0 24 24\" width=\"20\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" class=\"share-button__icon\"><title id=\"twitter-svg-title\" lang=\"en\">Twitter icon</title><path d=\"…\"></path></svg><!----></button><button isblank=\"true\" url=\"https://vuedation.phantomoon.com/\" class=\"share-button share-button--facebook share-button--circle share-button--outline\" type=\"button\" title=\"Vuedation\" quote=\"Vue + Vite で構築した仮想書籍サイトです\"><!----><svg aria-labelledby=\"facebook-svg-title\" height=\"20\" viewBox=\"0 0 24 24\" width=\"20\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" class=\"share-button__icon\"><title id=\"facebook-svg-title\" lang=\"en\">Facebook icon</title><path d=\"…\"></path></svg><!----><!----></button><button isblank=\"true\" url=\"https://vuedation.phantomoon.com/\" class=\"share-button share-button--linkedIn share-button--circle share-button--outline\" type=\"button\"><!----><svg aria-labelledby=\"linkedin-svg-title\" height=\"20\" viewBox=\"0 0 24 24\" width=\"20\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" class=\"share-button__icon\"><title id=\"linkedin-svg-title\" lang=\"en\">LinkedIn icon</title><path d=\"…\"></path></svg><!----><!----></button><div class=\"lt-tb:hidden bg-transparent rounded-lg w-auto p-4 inline-flex\"><label for=\"toggle\" class=\"cursor-pointer inline-flex relative items-center\"><input type=\"checkbox\" id=\"toggle\" class=\"sr-only peer\"><div class=\"rounded-full bg-slate-200 h-6 w-11 peer-focus:outline-none peer peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:ring-4 peer-focus:ring-slate-300 dark:bg-slate-300 dark:peer-focus:ring-indigo-300 ''] after:absolute after:top-[2px] after:left-[2px] after:bg-white dark:bg-slate-500 after:border-slate-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-slate-400 peer-checked:bg-indigo-600\"></div></label></div><!-- ここに対象の要素がある --></div>",
+      "before": {
+        "targetOutcome": "violation",
+        "target": {
+          "tag": "button",
+          "role": "button",
+          "name": "",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "control": {
+          "tag": "button",
+          "role": "button",
+          "name": "",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "ruleCounts": {
+          "button-name": 1,
+          "label": 1,
+          "page-has-heading-one": 1
+        }
+      }
+    },
+    {
+      "id": "g16",
+      "site": "vuedation.phantomoon.com",
+      "ruleId": "link-name",
+      "help": "Links must have discernible text",
+      "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+      "count": 65,
+      "source": "context",
+      "documentHtml": "<div class=\"FontAwesome__inner\"><ul class=\"FontAwesome__list\"><li class=\"FontAwesome__item\"><a href=\"https://www.instagram.com/xxxx/\" target=\"_blank\" rel=\"noopener noreferrer\" data-bench-target=\"\"><svg class=\"svg-inline--fa fa-square-instagram fa-3x\" aria-hidden=\"true\" focusable=\"false\" data-prefix=\"fab\" data-icon=\"square-instagram\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 448 512\"><path class=\"\" fill=\"currentColor\" d=\"…\"></path></svg></a></li><li class=\"FontAwesome__item\"><a href=\"https://www.linkedin.com/in/xxxx\" target=\"_blank\" rel=\"noopener noreferrer\"><svg class=\"svg-inline--fa fa-linkedin fa-3x\" aria-hidden=\"true\" focusable=\"false\" data-prefix=\"fab\" data-icon=\"linkedin\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 448 512\"><path class=\"\" fill=\"currentColor\" d=\"…\"></path></svg></a></li><li class=\"FontAwesome__item\"><a href=\"https://github.com/annrie\" target=\"_blank\" rel=\"noopener noreferrer\"><svg class=\"svg-inline--fa fa-github fa-3x\" aria-hidden=\"true\" focusable=\"false\" data-prefix=\"fab\" data-icon=\"github\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 496 512\"><path class=\"\" fill=\"currentColor\" d=\"…\"></path></svg></a></li><li class=\"FontAwesome__item\"><a href=\"https://twitter.com/xxxx\" target=\"_blank\" rel=\"noopener noreferrer\"><svg class=\"svg-inline--fa fa-square-twitter fa-3x\" aria-hidden=\"true\" focusable=\"false\" data-prefix=\"fab\" data-icon=\"square-twitter\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 448 512\"><path class=\"\" fill=\"currentColor\" d=\"…\"></path></svg></a></li><li class=\"FontAwesome__item\"><a href=\"https://www.facebook.com/xxxx\" target=\"_blank\" rel=\"noopener noreferrer\"><svg class=\"svg-inline--fa fa-facebook fa-3x\" aria-hidden=\"true\" focusable=\"false\" data-prefix=\"fab\" data-icon=\"facebook\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><path class=\"\" fill=\"currentColor\" d=\"…\"></path></svg></a></li></ul></div>",
+      "modelElement": "<a href=\"https://www.instagram.com/xxxx/\" target=\"_blank\" rel=\"noopener noreferrer\"><svg class=\"svg-inline--fa fa-square-instagram fa-3x\" aria-hidden=\"true\" focusable=\"false\" data-prefix=\"fab\" data-icon=\"square-instagram\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 448 512\"><path class=\"\" fill=\"currentColor\" d=\"…\"></path></svg></a>",
+      "modelContext": "<div class=\"FontAwesome__inner\"><ul class=\"FontAwesome__list\"><li class=\"FontAwesome__item\"><!-- ここに対象の要素がある --></li><li class=\"FontAwesome__item\"><a href=\"https://www.linkedin.com/in/xxxx\" target=\"_blank\" rel=\"noopener noreferrer\"><svg class=\"svg-inline--fa fa-linkedin fa-3x\" aria-hidden=\"true\" focusable=\"false\" data-prefix=\"fab\" data-icon=\"linkedin\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 448 512\"><path class=\"\" fill=\"currentColor\" d=\"…\"></path></svg></a></li><li class=\"FontAwesome__item\"><a href=\"https://github.com/annrie\" target=\"_blank\" rel=\"noopener noreferrer\"><svg class=\"svg-inline--fa fa-github fa-3x\" aria-hidden=\"true\" focusable=\"false\" data-prefix=\"fab\" data-icon=\"github\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 496 512\"><path class=\"\" fill=\"currentColor\" d=\"…\"></path></svg></a></li><li class=\"FontAwesome__item\"><a href=\"https://twitter.com/xxxx\" target=\"_blank\" rel=\"noopener noreferrer\"><svg class=\"svg-inline--fa fa-square-twitter fa-3x\" aria-hidden=\"true\" focusable=\"false\" data-prefix=\"fab\" data-icon=\"square-twitter\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 448 512\"><path class=\"\" fill=\"currentColor\" d=\"…\"></path></svg></a></li><li class=\"FontAwesome__item\"><a href=\"https://www.facebook.com/xxxx\" target=\"_blank\" rel=\"noopener noreferrer\"><svg class=\"svg-inline--fa fa-facebook fa-3x\" aria-hidden=\"true\" focusable=\"false\" data-prefix=\"fab\" data-icon=\"facebook\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><path class=\"\" fill=\"currentColor\" d=\"…\"></path></svg></a></li></ul></div>",
+      "before": {
+        "targetOutcome": "violation",
+        "target": {
+          "tag": "a",
+          "role": "link",
+          "name": "",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "control": {
+          "tag": "a",
+          "role": "link",
+          "name": "",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "ruleCounts": {
+          "link-name": 5,
+          "page-has-heading-one": 1
+        }
+      }
+    },
+    {
+      "id": "g17",
+      "site": "vuedation.phantomoon.com",
+      "ruleId": "svg-img-alt",
+      "help": "<svg> elements with an img or image role must have alternative text",
+      "failureSummary": "Fix any of the following:\n  Element has no child that is a title\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+      "count": 26,
+      "source": "context",
+      "documentHtml": "<div class=\"PageHero\"><div class=\"PageHero__wrap -home bg-hero-overlapping-circles dark:bg-dark-50/50\"><div class=\"PageHero__inner\"><div class=\"PageHero__content\"><h1 class=\"PageHero__heading\"><span><b><span>Vuedation(Vue3 + Vite)</span></b><span class=\"PageHero__headingEn\">Vue.js 3</span><span>でWeb開発</span></span></h1><p class=\"PageHero__description\"><span>これは<b>架空の書籍</b>「Vue.js 3による一歩進んだWeb開発」の<mark><em>仮想紹介サイト</em></mark>です<br>Vue3を使いこなし最新バージョンの関連ライブラリやハイレベルフレームワークと統合し、プロジェクト全体を構築できるようにする方法について学んでいきます。</span></p></div><div class=\"PageHero__scroll\"><span>Scroll</span></div></div></div><button class=\"PageHero__control -prev\"><svg role=\"img\" data-bench-target=\"\"><use xlink:href=\"#svg-prev\"></use></svg><span>Form</span></button><button class=\"PageHero__control -next\"><svg role=\"img\"><use xlink:href=\"#svg-next\"></use></svg><span>About</span></button><div class=\"PageHero__bg\"><div class=\"PageHero__canvas\"><canvas data-engine=\"three.js r147\" width=\"412\" height=\"753\" id=\"canvas_threejs\" style=\"display: block; width: 412px; height: 753px; touch-action: none;\"></canvas></div></div></div>",
+      "modelElement": "<svg role=\"img\"><use xlink:href=\"#svg-prev\"></use></svg>",
+      "modelContext": "<div class=\"PageHero\"><div class=\"PageHero__wrap -home bg-hero-overlapping-circles dark:bg-dark-50/50\"><div class=\"PageHero__inner\"><div class=\"PageHero__content\"><h1 class=\"PageHero__heading\"><span><b><span>Vuedation(Vue3 + Vite)</span></b><span class=\"PageHero__headingEn\">Vue.js 3</span><span>でWeb開発</span></span></h1><p class=\"PageHero__description\"><span>これは<b>架空の書籍</b>「Vue.js 3による一歩進んだWeb開発」の<mark><em>仮想紹介サイト</em></mark>です<br>Vue3を使いこなし最新バージョンの関連ライブラリやハイレベルフレームワークと統合し、プロジェクト全体を構築できるようにする方法について学んでいきます。</span></p></div><div class=\"PageHero__scroll\"><span>Scroll</span></div></div></div><button class=\"PageHero__control -prev\"><!-- ここに対象の要素がある --><span>Form</span></button><button class=\"PageHero__control -next\"><svg role=\"img\"><use xlink:href=\"#svg-next\"></use></svg><span>About</span></button><div class=\"PageHero__bg\"><div class=\"PageHero__canvas\"><canvas data-engine=\"three.js r147\" width=\"412\" height=\"753\" id=\"canvas_threejs\" style=\"display: block; width: 412px; height: 753px; touch-action: none;\"></canvas></div></div></div>",
+      "before": {
+        "targetOutcome": "violation",
+        "target": {
+          "tag": "svg",
+          "role": "image",
+          "name": "",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "control": {
+          "tag": "button",
+          "role": "button",
+          "name": "Form",
+          "ignored": false,
+          "ignoredReasons": []
+        },
+        "ruleCounts": {
+          "svg-img-alt": 2
+        }
+      }
+    }
+  ]
+}
