@@ -5,7 +5,7 @@ An English summary is in [README.md](README.md).
 
 ## 1. 入力
 
-- 作者の 8 サイト 51 ページ（`results/urls.txt`。shiori の 1 ページだけ URL を伏せている）を puppeteer-core と axe-core 4.14.0 で開き、wcag2a/aa・wcag21a/aa・best-practice のタグで検査した。
+- 作者の 8 サイト 51 ページ（`results/urls.txt`）を puppeteer-core と axe-core 4.14.0 で開き、wcag2a/aa・wcag21a/aa・best-practice のタグで検査した。
 - 規則を 3 つに分けた。
   - 比べる対象: 要素（とその子）だけで直せて、断片で検査し直せる規則。
   - 対象外・色: color-contrast・link-in-text-block。Rhea（この検証の元になった a11y 検査サービス）では色を計算で出すため。

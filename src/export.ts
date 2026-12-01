@@ -44,8 +44,6 @@ function transform(src: string, text: string): string {
   // 作業メモの書き込み（「（2026-12-01 本人）」など）を外す
   if (src.endsWith("urls.txt")) {
     out = out.replace(/（\d{4}-\d{2}-\d{2} 本人）/g, "").replace(/本人のサイト/g, "作者のサイト");
-    // shiori の URL は公開しない（ホスト名にアカウントの文字列が入るため。2026-12-01 作者の決定）。行をコメントに替え、ページ数は残す
-    out = out.replace(/^https:\/\/shiori\.[^\s]+$/m, "# （shiori のトップ 1 ページ。URL は公開していない）");
   }
   if (src.endsWith("rating-sheet.md")) out = out.replace(/本人が決定/g, "作者が決定");
   return out;

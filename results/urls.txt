@@ -38,7 +38,7 @@ https://ladybugsclub.com/news
 https://ladybugsclub.com/stores
 https://ladybugsclub.com/owner
 # shiori: a11y の検査をしていない。トップだけ（画面はクライアント側で組み立てる）
-# （shiori のトップ 1 ページ。URL は公開していない）
+https://shiori.blastspinner.workers.dev/
 # irorinote.com: a11y の検査をしていない
 https://irorinote.com/
 https://irorinote.com/courses
